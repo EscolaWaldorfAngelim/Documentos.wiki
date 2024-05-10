@@ -1,0 +1,1 @@
+Temos uma planilha com todo fechamento de 2023
