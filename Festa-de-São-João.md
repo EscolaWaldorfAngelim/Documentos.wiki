@@ -4,7 +4,11 @@
 * 3L de leite integral
 * 1 lata de leite condensado
 * 3 col. de sopa de Chocolate 50% para cada litro de leite (9 nessa receita)
-* 3 col. de sopa de Amido de Milho(Maisena) para cada litro de leite (9 nessa receita)
+* 2 col. de sopa de Amido de Milho(Maisena) para cada litro de leite (9 nessa receita)
+
+IMPORTANTE!
+Antes de colocar a maisena na receita, precisa diluir ela em um copo separado com um pouco do leite puro.
+Acrescentar na receita diluído com os demais ingredientes e a seguir levar ao fogo até engrossar
 
 ***
 
