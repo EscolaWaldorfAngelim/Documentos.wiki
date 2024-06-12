@@ -85,3 +85,27 @@ Outra dica é alugar uma suqueira, mantem tudo gelado sem precisar comprar gelo
 5. Despeje a massa em uma forma untada e enfarinhada.
 6. Asse por aproximadamente 35-40 minutos, ou até que um palito inserido no centro saia limpo.
 7. Deixe esfriar antes de desenformar.
+
+# Receita de Paçoca
+
+**Ingredientes**
+- 500g de amendoim torrado e sem casca
+- 1 xícara de açúcar
+- 1/2 colher (chá) de sal
+- 1/2 xícara de farinha de mandioca torrada
+
+**Modo de Preparo**
+1. No processador de alimentos ou liquidificador, coloque o amendoim torrado, o açúcar e o sal.
+2. Processe até que o amendoim esteja bem triturado e comece a formar uma pasta.
+3. Adicione a farinha de mandioca e processe novamente até que todos os ingredientes estejam bem misturados e a massa esteja homogênea.
+4. Retire a massa do processador e coloque em uma assadeira.
+5. Com as mãos ou com a ajuda de um rolo, compacte bem a massa para que ela fique bem firme.
+6. Deixe descansar por algumas horas para que a paçoca fique firme e fácil de cortar.
+7. Corte em pedaços do tamanho desejado e sirva.
+
+---
+
+## Dicas:
+- Se preferir, você pode modelar a paçoca em forminhas antes de compactar.
+- Conserve a paçoca em um recipiente bem fechado para manter a crocância.
+
