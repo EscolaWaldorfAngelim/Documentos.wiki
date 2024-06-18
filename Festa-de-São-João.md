@@ -32,7 +32,7 @@ Ingredientes
 - 1 colher (sopa) de fermento em pó
 - 1 pitada de sal
 
-Bolo de Fubá
+## Bolo de Fubá
 
 Ingredientes
 - 2 xícaras de fubá
