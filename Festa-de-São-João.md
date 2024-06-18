@@ -10,9 +10,7 @@ IMPORTANTE!
 Antes de colocar a maisena na receita, precisa diluir ela em um copo separado com um pouco do leite puro.
 Acrescentar na receita diluído com os demais ingredientes e a seguir levar ao fogo até engrossar
 
-***
-
-**Suco de Uva**
+# Suco de Uva (como diluir)
 
 O ideal é diluir o suco numa proporção de 3/1, ou seja, para cada 3 medidas de suco, 1 medida de agua.
 Ajuda muito de tiver uma jarra pequena com medida. As canecas são diferentes entao é melhor ter uma medida padrão.
@@ -24,7 +22,7 @@ Outra dica é alugar uma suqueira, mantem tudo gelado sem precisar comprar gelo
 
 ## Bolo de Milho
 
-### Ingredientes
+Ingredientes
 - 1 lata de milho verde (sem a água)
 - 1 lata de leite condensado
 - 1 lata de leite (use a lata de leite condensado como medida)
@@ -34,9 +32,9 @@ Outra dica é alugar uma suqueira, mantem tudo gelado sem precisar comprar gelo
 - 1 colher (sopa) de fermento em pó
 - 1 pitada de sal
 
-## Bolo de Fubá
+Bolo de Fubá
 
-### Ingredientes
+Ingredientes
 - 2 xícaras de fubá
 - 2 xícaras de açúcar
 - 3 ovos
@@ -48,7 +46,7 @@ Outra dica é alugar uma suqueira, mantem tudo gelado sem precisar comprar gelo
 
 ## Bolo de Aipim
 
-### Ingredientes
+Ingredientes
 - 1 kg de aipim (mandioca) ralado
 - 3 xícaras de açúcar
 - 4 ovos
@@ -59,7 +57,7 @@ Outra dica é alugar uma suqueira, mantem tudo gelado sem precisar comprar gelo
 
 ## Bolo de Laranja
 
-### Ingredientes
+Ingredientes
 - 2 xícaras de farinha de trigo
 - 1 1/2 xícaras de açúcar
 - 4 ovos
@@ -71,7 +69,7 @@ Outra dica é alugar uma suqueira, mantem tudo gelado sem precisar comprar gelo
 
 ## Bolo de Coco
 
-### Ingredientes
+Ingredientes
 - 2 xícaras de farinha de trigo
 - 1 1/2 xícaras de açúcar
 - 4 ovos
@@ -81,7 +79,7 @@ Outra dica é alugar uma suqueira, mantem tudo gelado sem precisar comprar gelo
 - 1 colher (sopa) de fermento em pó
 - 1 pitada de sal
 
-### Modo de Preparo para todos os bolos
+Modo de Preparo para todos os bolos
 1. Preaqueça o forno a 180°C.
 2. Em uma tigela, bata os ovos com o açúcar até obter uma mistura clara e fofa.
 3. Adicione os demais ingredientes menos a farinha, o fermento e o sal.
@@ -90,15 +88,16 @@ Outra dica é alugar uma suqueira, mantem tudo gelado sem precisar comprar gelo
 6. Asse por aproximadamente 35-40 minutos, ou até que um palito inserido no centro saia limpo.
 7. Deixe esfriar antes de desenformar.
 
+---
 # Receita de Paçoca
 
-**Ingredientes**
+Ingredientes
 - 500g de amendoim torrado e sem casca
 - 1 xícara de açúcar
 - 1/2 colher (chá) de sal
 - 1/2 xícara de farinha de mandioca torrada
 
-**Modo de Preparo**
+Modo de Preparo
 1. No processador de alimentos ou liquidificador, coloque o amendoim torrado, o açúcar e o sal.
 2. Processe até que o amendoim esteja bem triturado e comece a formar uma pasta.
 3. Adicione a farinha de mandioca e processe novamente até que todos os ingredientes estejam bem misturados e a massa esteja homogênea.
