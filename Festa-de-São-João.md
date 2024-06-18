@@ -107,9 +107,33 @@ Outra dica é alugar uma suqueira, mantem tudo gelado sem precisar comprar gelo
 6. Deixe descansar por algumas horas para que a paçoca fique firme e fácil de cortar.
 7. Corte em pedaços do tamanho desejado e sirva.
 
----
-
-## Dicas:
+Dicas:
 - Se preferir, você pode modelar a paçoca em forminhas antes de compactar.
 - Conserve a paçoca em um recipiente bem fechado para manter a crocância.
 
+---
+# Receita de Quentão sem Álcool
+
+Ingredientes
+- 1 litro de suco de maçã
+- 1 xícara de água
+- 1 xícara de açúcar
+- 1 laranja (cortada em rodelas)
+- 1 limão (cortado em rodelas)
+- 1 pedaço de gengibre (aproximadamente 5 cm, cortado em fatias)
+- 3 paus de canela
+- 5 cravos-da-índia
+- 3 anis-estrelados
+
+Modo de Preparo
+1. Em uma panela grande, adicione o açúcar e leve ao fogo médio, mexendo sempre, até caramelizar levemente.
+2. Adicione a água cuidadosamente (o caramelo pode espirrar), mexendo até o caramelo dissolver completamente.
+3. Acrescente o suco de maçã, as rodelas de laranja e limão, o gengibre, os paus de canela, os cravos e o anis-estrelado.
+4. Deixe a mistura ferver, reduza o fogo e cozinhe por cerca de 15-20 minutos para que os sabores se misturem bem.
+5. Coe o quentão para remover as especiarias e as frutas.
+6. Sirva quente.
+
+Dicas:
+- Para uma variação, você pode substituir o suco de maçã por suco de uva ou abacaxi.
+- Se preferir, adicione uma maçã cortada em cubos pequenos no final da preparação para dar um toque especial.
+- Experimente adicionar um pouco de cravo em pó ou noz-moscada para um sabor extra.
