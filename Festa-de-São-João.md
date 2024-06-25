@@ -2,7 +2,7 @@
 
 Aqui você encontrará planilhas e arquivos digitais
 
-** Arquivos
+**Arquivos
 
 #### [Arquivos da comissão de eventos](https://github.com/EscolaWaldorfAngelim/Documentos/tree/main/5_Comissoes/Eventos) 
 
