@@ -21,8 +21,9 @@ Acrescentar na receita diluindo com os demais ingredientes e a seguir levar ao
 # Suco de Uva (como diluir)
 
 O ideal é diluir o suco numa proporção de 3/1, ou seja, para cada 3 medidas de suco, 1 medida de agua.
-Ajuda muito de tiver uma jarra pequena com medida. As canecas são diferentes entao é melhor ter uma medida padrão.
+Ajuda muito se tiver uma jarra pequena com medida. As canecas são diferentes entao é melhor ter uma medida padrão.
 Outra dica é alugar uma suqueira, mantem tudo gelado sem precisar comprar gelo
+Em 2022, a sala que organizou o suco fez uma planilha SUPER completa - deem uma olhada [Aqui](https://github.com/EscolaWaldorfAngelim/Documentos/blob/main/5_Comissoes/Eventos/2022%20-%20Festa%20junina/S%C3%A3o%20Jo%C3%A3o%20Angelim%202022%20-%20Balan%C3%A7o%20barracas%20de%20Sucos.pdf)!
 
 ***
 
