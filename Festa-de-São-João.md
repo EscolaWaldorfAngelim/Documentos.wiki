@@ -1,3 +1,11 @@
+# Histórico
+
+Aqui você encontrará planilhas e arquivos digitais
+
+** Arquivos
+
+#### [Arquivos da comissão de eventos](https://github.com/EscolaWaldorfAngelim/Documentos/tree/main/5_Comissoes/Eventos) 
+
 # Receitas Bebidas
 
 **Chocolate Quente Cremoso**
@@ -7,8 +15,8 @@
 * 2 col. de sopa de Amido de Milho(Maisena) para cada litro de leite (9 nessa receita)
 
 IMPORTANTE!
-Antes de colocar a maisena na receita, precisa diluir ela em um copo separado com um pouco do leite puro.
-Acrescentar na receita diluído com os demais ingredientes e a seguir levar ao fogo até engrossar
+Antes de colocar a maisena na receita, precisa diluí-la em um copo separado com um pouco do leite puro.
+Acrescentar na receita diluindo com os demais ingredientes e a seguir levar ao fogo até engrossar
 
 # Suco de Uva (como diluir)
 
