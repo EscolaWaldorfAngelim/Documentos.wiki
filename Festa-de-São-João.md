@@ -1,8 +1,8 @@
 # Histórico
 
-Aqui você encontrará planilhas e arquivos digitais
+Aqui você encontrará planilhas e arquivos digitais de anos anteriores. Sempre bom dar uma olhada e ver quanto gastamos, quanto compramos, quantas pessoas vieram etc! Essa é nossa historia, nosso conhecimento compartilhado, ajudem a contribuir para termos as mesmas informações para gerações futuras
 
-**Arquivos
+**Arquivos**
 
 #### [Arquivos da comissão de eventos](https://github.com/EscolaWaldorfAngelim/Documentos/tree/main/5_Comissoes/Eventos) 
 
