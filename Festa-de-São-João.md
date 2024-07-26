@@ -8,11 +8,11 @@ Aqui você encontrará planilhas e arquivos digitais de anos anteriores. Sempre 
 
 # Receitas Bebidas
 
-**Chocolate Quente Cremoso**
-* 3L de leite integral
-* 1 lata de leite condensado
-* 3 col. de sopa de Chocolate 50% para cada litro de leite (9 nessa receita)
-* 2 col. de sopa de Amido de Milho(Maisena) para cada litro de leite (9 nessa receita)
+# Chocolate Quente Cremoso
+- 3L de leite integral
+- 1 lata de leite condensado
+- 3 col. de sopa de Chocolate 50% para cada litro de leite (9 nessa receita)
+- 2 col. de sopa de Amido de Milho(Maisena) para cada litro de leite (9 nessa receita)
 
 IMPORTANTE!
 Antes de colocar a maisena na receita, precisa diluí-la em um copo separado com um pouco do leite puro.
