@@ -167,3 +167,38 @@ Modo de Preparo
 Desligue o fogo e transfira a canjica para uma tigela. Sirva a seguir regada com raspas de laranja, mel e polvilhada com amendoim.
 
 Retirado do site https://panelinha.com.br/receita/canjica-com-raspas-de-laranja-e-mel
+
+---
+# Receita de vinagrete
+Ingredientes:
+- 8 kg de tomates
+- 7 kg de cebolas
+- 4 kg de pimentões 
+- 1,5 kg de salsinha e cebolinha
+- 2 litros de azeite de oliva ou óleo de sua preferência
+- 4 litros de vinagre
+- 500 g de sal
+- 200 g de açúcar
+- Pimenta-do-reino e orégano a gosto
+
+Modo de Preparo:
+
+1. *Preparação dos Ingredientes:*
+   - Lave bem todos os vegetais.
+   - Pique os tomates, as cebolas, os pimentões em cubos pequenos e uniformes.
+   - Pique finamente a salsinha e a cebolinha.
+
+2. *Mistura:*
+   - Em um recipiente grande, misture os tomates, as cebolas, os pimentões, a salsinha e a cebolinha.
+   - Adicione o sal, a pimenta-do-reino, oregano e o açúcar
+   - Despeje o azeite e o vinagre sobre a mistura de vegetais.
+   - Misture tudo muito bem para garantir que todos os ingredientes estejam bem incorporados.
+
+3. *Ajustes Finais:*
+   - Prove e ajuste o tempero conforme necessário. Pode ser necessário mais sal, vinagre ou azeite, dependendo do seu gosto.
+   - Deixe descansar por pelo menos 1 hora antes de servir para que os sabores se misturem bem.
+
+Dicas:
+- *Armazenamento:* O vinagrete pode ser armazenado na geladeira por até 2 dias. Se for fazer com antecedência, adicione o sal e o vinagre somente algumas horas antes de servir para evitar que os vegetais soltem muita água.
+
+---
