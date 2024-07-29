@@ -243,13 +243,13 @@ canela em pó a gosto
 
 Ingredientes:
 - 8 bananas verdes
-- 2 cenouras raladas
-- 1 abobrinha ralada
-- 1 cebola pequena picada em cubinhos pequenos
-- 2 dentes de alho picado em cubinhos pequenos
-- 1 tomate picado em cubinhos pequenos
-- 1/2 pimentão picado em cubinhos pequenos
-- de molho de tomate
+- 3 cenouras raladas
+- 2 abobrinha ralada
+- 1 cebola grande picada em cubinhos pequenos
+- 5 dentes de alho picado em cubinhos pequenos
+- 1 pimentão amarelo picado em cubinhos pequenos
+- 1 pimentão verde picado em cubinhos pequenos
+- molho de tomate
 - sal
 
 Para a banana louca, só utiliamos as cascas das bananas. O fruto você pode porcessar no liquidificador para criar biomassa de banana e aproveitar em outros pratos.
@@ -259,5 +259,6 @@ Para a banana louca, só utiliamos as cascas das bananas. O fruto você pode por
 3. Em uma panela de pressão, coloque água até a metade e deixe a água ferver. Em seguida, coloque as bananas na panela. A água deve cobrir todas as bananas. Coloque a tampa da panela e deixe cozinhar por 8min assim que iniciar a pressão.
 4. Assim que a panela esfriar e a pressão acabar, retire as bananas da água e separe o fruto das cascas. 
 5. Desfie as cascas com garfo.
-6. Em uma panela grande, refogue o alho, cebola e demais ingredientes. 
-7. Adicione as cascas da banana, o molho e tempere com sal a gosto.
+6. Em uma panela grande, refogue o alho, cebola e demais ingredientes. Adicionar o sal aos poucos, cada vez que adicionar um dos ingredientes.
+7. Adicione as cascas da banana.
+8. Adicione o molho e corrija o sal se necessário.
