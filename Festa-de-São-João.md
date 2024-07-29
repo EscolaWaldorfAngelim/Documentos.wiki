@@ -202,3 +202,37 @@ Dicas:
 - *Armazenamento:* O vinagrete pode ser armazenado na geladeira por até 2 dias. Se for fazer com antecedência, adicione o sal e o vinagre somente algumas horas antes de servir para evitar que os vegetais soltem muita água.
 
 ---
+
+# Receita de Curau de milho vegano
+
+Ingredientes:
+3 latas de milho verde (sem água)
+1 xícara (chá) de açúcar (aconselho ir dosando, pois vai muito do gosto de cada um)
+5 colheres (sopa) de amido de milho
+1 litro de leite de coco
+canela em pó a gosto
+1/2 colher (chá) de sal
+400 g de coco ralado
+
+1. No liquidificador bata 500 ml de leite de coco e os milhos até todos os grãos estejam bem batidos.
+2. Em seguida coe, dispense a poupa, devolva ao liquidificador (já lavado) e inclua os outros ingredientes, inclusive os outros 500 ml de leite de coco.
+3. Após bater, coloque a mistura em uma panela e leve ao fogão, deixando cozinhar em fogo médio e mexendo continuamente durante 30 minutos.
+4. Após esse tempo estará pronto e você poderá colocar o curau na travessa e levar à geladeira.
+
+---
+
+# Receita de Arroz doce
+
+- 1 xícara de arroz
+- ⁠2 xícaras de água
+- ⁠3 xícaras de leite
+- ⁠3 cravos em flor
+- ⁠3 paus de canela
+- ⁠1/3 de xícara de açúcar 
+- ⁠1 pitada de sala
+- Raspas de casca de laranja ou limão siciliano
+
+1. Tudo isso pra panela até ferver. Mexendo sempre.
+2. Abaixa o fogo (eu coloco no mínimo) e deixa até cozinhar o arroz
+3. Quando estiver cozido, desligar o fogo e acrescentar raspas de 1 limão siciliano e meia lata de leite condensado 
+4. Quando esfriar se você achar que ficou muito seco pode ajustar colocando leite ou leite condensado
