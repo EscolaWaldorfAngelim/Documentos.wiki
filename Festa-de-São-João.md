@@ -236,3 +236,28 @@ canela em pó a gosto
 2. Abaixa o fogo (eu coloco no mínimo) e deixa até cozinhar o arroz
 3. Quando estiver cozido, desligar o fogo e acrescentar raspas de 1 limão siciliano e meia lata de leite condensado 
 4. Quando esfriar se você achar que ficou muito seco pode ajustar colocando leite ou leite condensado
+
+---
+
+# Receita de Banana Louca
+
+Ingredientes:
+- 8 bananas verdes
+- 2 cenouras raladas
+- 1 abobrinha ralada
+- 1 cebola pequena picada em cubinhos pequenos
+- 2 dentes de alho picado em cubinhos pequenos
+- 1 tomate picado em cubinhos pequenos
+- 1/2 pimentão picado em cubinhos pequenos
+- de molho de tomate
+- sal
+
+Para a banana louca, só utiliamos as cascas das bananas. O fruto você pode porcessar no liquidificador para criar biomassa de banana e aproveitar em outros pratos.
+
+1. Separe as bananas do cacho com o talo, para que não abram durante o cozimento. 
+2. Lave bem as bananas.
+3. Em uma panela de pressão, coloque água até a metade e deixe a água ferver. Em seguida, coloque as bananas na panela. A água deve cobrir todas as bananas. Coloque a tampa da panela e deixe cozinhar por 8min assim que iniciar a pressão.
+4. Assim que a panela esfriar e a pressão acabar, retire as bananas da água e separe o fruto das cascas. 
+5. Desfie as cascas com garfo.
+6. Em uma panela grande, refogue o alho, cebola e demais ingredientes. 
+7. Adicione as cascas da banana, o molho e tempere com sal a gosto.
