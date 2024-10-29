@@ -263,5 +263,5 @@ Para a banana louca, só utiliamos as cascas das bananas. O fruto você pode por
 7. Adicione as cascas da banana.
 8. Adicione o molho e corrija o sal se necessário.
 
-Video do passo-a-passo da receita: https://youtu.be/tm033uDzHXA
+Video do passo-a-passo da receita: [Receita banana louca](https://youtu.be/tm033uDzHXA)
 
