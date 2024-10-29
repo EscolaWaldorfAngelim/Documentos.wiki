@@ -277,3 +277,27 @@ Vamos aproveitar o descarte da banana da receita da banana louca para a produç�
 Cozinhe as bananas verdes na pressão, retire as cascas, processe elas no processador até o ponto de pasta. Depois, leve a biomassa processada ao fogo e adicione o açúcar e o chocolate. Assim que o chocolate derreter, desligue o fogo e espere esfirar. Dai é só fazer as bolinhas e passar no granulado. Conservar em geladeira.
 
 Fonte: https://youtube.com/shorts/NCAFvVo7i-I?si=hnObZjxUm53Opu40
+
+---
+
+# Receita do biscoito de gengibre
+
+- 2 1/2 xícaras de farinha de trigo
+- 1/2 xícara de manteiga gelada picada
+- 1/2 xícara de açúcar mascavo
+- 1 ovo batido
+- 4 colheres de chá de mel
+- 2 colheres de chá de gengibre em pó (ou 2 colheres de sopa de gengibre fresco ralado)
+- 1 colher de chá rasa de canela
+- 1 pitada de sal
+- 2 colheres de sopa de água
+
+Massa:
+Primeiro misturar todos os secos. Em seguida adicionar manteiga, mel, ovo e água. Misturar tudo até formar uma massa homogenia e firme.
+
+Abertura e corte da massa:
+Porcionar a massa em pedaços menores e abrir em placas de 3mm a 5mm de espessura. Para abrir as placas, sugerimos utilizar 2 folhas de papel manteiga e um rolo de massa. Serão necessárias várias folhas de papel manteiga para que uma placa de massa não grude na outra, pois antes de cortas os biscoitos, as massas devem ser levadas para a geladeira por, pelo menos, 2h. 
+
+Exemplo de como utiliar as folhas de papel manteiga para abrir as massas: https://www.youtube.com/watch?app=desktop&v=pEhWUqRj9do
+
+Depois de cortas os biscoitos, levar ao forno pré-aquecido a 180ºC por cerca de 12min. Tirá-lo do forno quando começarem a dourar. Esperar esfriarem por completo antes de manusear.
