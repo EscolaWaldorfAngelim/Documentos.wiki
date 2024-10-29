@@ -298,6 +298,6 @@ Primeiro misturar todos os secos. Em seguida adicionar manteiga, mel, ovo e águ
 Abertura e corte da massa:
 Porcionar a massa em pedaços menores e abrir em placas de 3mm a 5mm de espessura. Para abrir as placas, sugerimos utilizar 2 folhas de papel manteiga e um rolo de massa. Serão necessárias várias folhas de papel manteiga para que uma placa de massa não grude na outra, pois antes de cortas os biscoitos, as massas devem ser levadas para a geladeira por, pelo menos, 2h. 
 
-Exemplo de como utiliar as folhas de papel manteiga para abrir as massas: https://www.youtube.com/watch?app=desktop&v=pEhWUqRj9do
+Exemplo de como utilizar as folhas de papel manteiga para abrir as massas: https://www.youtube.com/watch?app=desktop&v=pEhWUqRj9do
 
 Depois de cortas os biscoitos, levar ao forno pré-aquecido a 180ºC por cerca de 12min. Tirá-lo do forno quando começarem a dourar. Esperar esfriarem por completo antes de manusear.
