@@ -263,5 +263,17 @@ Para a banana louca, só utiliamos as cascas das bananas. O fruto você pode por
 7. Adicione as cascas da banana.
 8. Adicione o molho e corrija o sal se necessário.
 
-Video do passo-a-passo da receita: [Receita banana louca](https://youtu.be/tm033uDzHXA)
+Video do passo-a-passo da receita: https://youtu.be/KymPF0cwa24
 
+---
+
+# Receita de brigadeiro de biomassa de banana
+
+Vamos aproveitar o descarte da banana da receita da banana louca para a produção desses brigadeiros. A sugestão de receita é:
+- 4 bananas verdes cozidas e processadas até virar uma pasta (somente a banana, sem as cascas)
+- 3 colheres de sopa de açúcar
+- 150g de chocolate amargo vegano
+
+Cozinhe as bananas verdes na pressão, retire as cascas, processe elas no processador até o ponto de pasta. Depois, leve a biomassa processada ao fogo e adicione o açúcar e o chocolate. Assim que o chocolate derreter, desligue o fogo e espere esfirar. Dai é só fazer as bolinhas e passar no granulado. Conservar em geladeira.
+
+Fonte: https://youtube.com/shorts/NCAFvVo7i-I?si=hnObZjxUm53Opu40
