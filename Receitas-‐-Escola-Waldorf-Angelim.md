@@ -212,7 +212,9 @@ Ingredientes:
 1 litro de leite de coco
 canela em pó a gosto
 1/2 colher (chá) de sal
-400 g de coco ralado
+400 g de coco ralado (Opcional)
+
+Rende aproximadamente 10 porções de 150ml
 
 1. No liquidificador bata 500 ml de leite de coco e os milhos até todos os grãos estejam bem batidos.
 2. Em seguida coe, dispense a poupa, devolva ao liquidificador (já lavado) e inclua os outros ingredientes, inclusive os outros 500 ml de leite de coco.
