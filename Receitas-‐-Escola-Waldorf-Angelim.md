@@ -265,8 +265,6 @@ Para a banana louca, só utiliamos as cascas das bananas. O fruto você pode por
 7. Adicione as cascas da banana.
 8. Adicione o molho e corrija o sal se necessário.
 
-Video do passo-a-passo da receita: https://youtu.be/KymPF0cwa24
-
 ---
 
 # Receita de brigadeiro de biomassa de banana
