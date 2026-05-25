@@ -98,6 +98,29 @@ Modo de Preparo para todos os bolos
 7. Deixe esfriar antes de desenformar.
 
 ---
+
+## Receita de Bolo de banana
+
+Bolo de banana integral  - 8 a 10 pedaços 
+
+- 8 banana maduras
+- 200 gr aveia flocos fino
+- 2 ovos inteiros 
+- Fermento em pó 
+- Canela em pó 
+- 1/2 chicara de manteiga derretida, ou óleo de coco
+- 100 gr de uva passa
+
+Modo de preparo 
+Bater no liquidificador a banana, o óleo, os ovos, e metade da uva passa, canela a gosto.
+
+Apos bater tudo, misturar na tijela com o ingredientes secos.
+
+Numa tijela colocar os ingredientes secos: aveia, fermento,  o restante da uva passa, canela a gosto
+
+Assar em 200°, por 45min.
+
+---
 # Receita de Paçoca
 
 Ingredientes
